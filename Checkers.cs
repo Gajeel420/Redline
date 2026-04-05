@@ -24,7 +24,7 @@ internal class Aternos : IChecker
 
     private static readonly ScrapingBrowser browser = new()
     {
-        UserAgent = FakeUserAgents.OperaGX,
+        UserAgent = FakeUserAgents.Chrome24,
         KeepAlive = true
     };
 
